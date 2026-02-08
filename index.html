@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wght@100..800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Frontend Mentor | Tech Book Club</title>
+</head>
+
+<body class="page">
+
+  <!-- ================= HEADER / HERO ================= -->
+  <header class="header">
+    <img
+    src="./images/pattern-glow.svg"
+    alt=""
+    aria-hidden="true"
+    class="header__glow"
+  >
+    <div class="header__inner">
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#" class="nav__logo">
+          <img src="./images/logo.svg" alt="Tech Book Club">
+        </a>
+      </nav>
+
+      <div class="hero">
+        <div class="hero__content">
+          <h1 class="hero__title">
+            Join the ultimate tech book club
+          </h1>
+
+          <p class="hero__description">
+            Turn your reading time into learning time with fellow tech enthusiasts.
+            Get curated recommendations, join vibrant discussions, and level up your
+            skills one chapter at a time.
+          </p>
+
+          <a href="#membership" class="button button--primary">
+            Review membership options
+            <img src="./images/icon-arrow-down.svg" alt="" aria-hidden="true" class="button__icon">
+          </a>
+
+          <aside class="social-proof social-proof--header">
+            <img
+              src="./images/image-avatars.webp"
+              alt="Avatars of Tech Book Club members"
+              class="social-proof__avatars"
+            >
+
+            <div class="social-proof__content">
+              <span class="social-proof__stars" aria-hidden="true">
+                <img src="./images/icon-star.svg" alt="">
+                <img src="./images/icon-star.svg" alt="">
+                <img src="./images/icon-star.svg" alt="">
+                <img src="./images/icon-star.svg" alt="">
+                <img src="./images/icon-star.svg" alt="">
+              </span>
+
+              <span class="social-proof__text">
+                200+ developers joined already
+              </span>
+            </div>
+          </aside>
+        </div>
+
+        <div class="hero__media">
+          <picture>
+            <source media="(min-width: 1024px)" srcset="./images/image-hero-desktop.webp">
+            <source media="(min-width: 768px)" srcset="./images/image-hero-tablet.webp">
+            <img
+              src="./images/image-hero-mobile.webp"
+              alt="Developers reading and discussing technical books together"
+            >
+          </picture>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================= MAIN ================= -->
+  <main>
+
+    <!-- ===== FEATURES ===== -->
+    <section class="features" aria-labelledby="features-title">
+      <h2 id="features-title" class="section-title">
+        Read together, grow together
+      </h2>
+
+      <div class="features__layout">
+        <ul class="features__list">
+          <li class="features__item">
+            <img src="./images/icon-check.svg" alt="" aria-hidden="true">
+            Monthly curated tech reads selected by industry experts
+          </li>
+          <li class="features__item">
+            <img src="./images/icon-check.svg" alt="" aria-hidden="true">
+            Virtual and in-person meetups for deep-dive discussions
+          </li>
+          <li class="features__item">
+            <img src="./images/icon-check.svg" alt="" aria-hidden="true">
+            Early access to new tech book releases
+          </li>
+          <li class="features__item">
+            <img src="./images/icon-check.svg" alt="" aria-hidden="true">
+            Author Q&amp;A sessions with tech thought leaders
+          </li>
+        </ul>
+
+        <div class="features__media">
+          <picture>
+            <source media="(min-width: 1024px)" srcset="./images/image-read-together-desktop.webp">
+            <source media="(min-width: 768px)" srcset="./images/image-read-together-tablet.webp">
+            <img
+              src="./images/image-read-together-mobile.webp"
+              alt="Group of developers reading together"
+            >
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== COMMUNITY ===== -->
+    <section class="community" aria-labelledby="community-title">
+      <h2 id="community-title" class="section-title">
+        Not your average book <span class="highlighted-word">club</span>
+      </h2>
+
+      <p class="community__description">
+        Connect with a community that speaks your language – from <strong>Python</strong> to <strong>TypeScript</strong>
+        and everything in between. Our discussions blend technical depth with
+        practical applications.
+      </p>
+
+      <div class="community__media">
+        <picture>
+          <source media="(min-width: 1024px)" srcset="./images/image-not-average-desktop.webp">
+          <source media="(min-width: 768px)" srcset="./images/image-not-average-tablet.webp">
+          <img
+            src="./images/image-not-average-mobile.webp"
+            alt="Developers collaborating in a tech book discussion"
+          >
+        </picture>
+      </div>
+    </section>
+
+    <!-- ===== STEPS ===== -->
+    <section class="steps" aria-labelledby="steps-title">
+      <h2 id="steps-title" class="section-title">
+        Your tech reading journey
+      </h2>
+
+      <ol class="steps__list">
+        <li class="steps__item">
+          <span class="steps__number">1</span>
+          <p class="steps__text">Choose your membership tier</p>
+        </li>
+        <li class="steps__item">
+          <span class="steps__number">2</span>
+          <p class="steps__text">Get your monthly book selection</p>
+        </li>
+        <li class="steps__item">
+          <span class="steps__number">3</span>
+          <p class="steps__text">Join our discussion forums</p>
+        </li>
+        <li class="steps__item">
+          <span class="steps__number">4</span>
+          <p class="steps__text">Attend exclusive meetups</p>
+        </li>
+      </ol>
+      <img src="./images/pattern-glow.svg" class="steps__glow" alt="">
+    </section>
+
+    <!-- ===== MEMBERSHIP ===== -->
+    <section id="membership" class="membership" aria-labelledby="membership-title">
+      <h2 id="membership-title" class="section-title">
+        Membership options
+      </h2>
+
+      <div class="membership__plans">
+
+        <article class="plan">
+          <h3 class="plan__title">Starter</h3>
+          <p class="plan__price">
+            <span class="plan__price-value">$19</span>
+            <span class="plan__price-period">/month</span>
+          </p>
+
+          <ul class="plan__features">
+            <li class="plan__feature"><img src="./images/icon-check.svg" alt="" aria-hidden="true">1 book/month</li>
+            <li class="plan__feature"><img src="./images/icon-check.svg" alt="" aria-hidden="true">Online forums</li>
+          </ul>
+
+          <a href="#" class="button button--primary">Subscribe now</a>
+        </article>
+
+        <article class="plan plan--highlighted">
+          <h3 class="plan__title">Pro</h3>
+          <p class="plan__price">
+            <span class="plan__price-value">$29</span>
+            <span class="plan__price-period">/month</span>
+          </p>
+
+          <ul class="plan__features">
+            <li class="plan__feature"><img src="./images/icon-check.svg" alt="" aria-hidden="true">2 books/month</li>
+            <li class="plan__feature"><img src="./images/icon-check.svg" alt="" aria-hidden="true">Virtual meetups</li>
+          </ul>
+
+          <a href="#" class="button button--primary">Subscribe now</a>
+        </article>
+
+        <article class="plan">
+          <h3 class="plan__title">Enterprise</h3>
+          <p class="plan__price plan__price--cust">Custom</p>
+
+          <ul class="plan__features">
+            <li class="plan__feature"><img src="./images/icon-check.svg" alt="" aria-hidden="true">Team access</li>
+            <li class="plan__feature"><img src="./images/icon-check.svg" alt="" aria-hidden="true">Private sessions</li>
+          </ul>
+
+          <a href="#" class="button button--primary">Talk to us</a>
+        </article>
+      </div>
+    </section>
+
+   
+    <!-- ===== TESTIMONIAL ===== -->
+    <section class="testimonial" aria-labelledby="testimonial-title">
+      <figure class="testimonial__figure">
+
+        <!-- ⭐ Rating áthelyezve ide -->
+        <div class="rating" aria-label="5 out of 5 stars">
+          <span class="rating__stars" aria-hidden="true">
+            <img src="./images/icon-star.svg" alt="">
+            <img src="./images/icon-star.svg" alt="">
+            <img src="./images/icon-star.svg" alt="">
+            <img src="./images/icon-star.svg" alt="">
+            <img src="./images/icon-star.svg" alt="">
+          </span>
+        </div>
+
+        <blockquote class="testimonial__quote">
+          <p>
+            “This book club transformed my technical reading from a solitary
+            activity into an enriching community experience. The discussions
+            are gold!”
+          </p>
+        </blockquote>
+
+        <figcaption class="testimonial__author">
+          Sarah Chen, Software Architect
+        </figcaption>
+
+      </figure>
+    </section>
+
+  </main>
+    <!-- ================= FOOTER ================= -->
+    <footer class="site-footer" aria-labelledby="footer-title">
+
+      <!-- CTA RÉSZ -->
+      <div class="site-footer__cta">
+        <h2 id="footer-title" class="site-footer__title">
+          Ready to debug your reading list?
+        </h2>
+
+        <a href="#membership" class="button button--secondary">
+          Review membership options
+          <img
+            src="./images/icon-arrow-up.svg"
+            alt=""
+            aria-hidden="true"
+            class="button__icon"
+          >
+        </a>
+
+        <aside class="social-proof">
+          <img
+            src="./images/image-avatars.webp"
+            alt="Avatars of Tech Book Club members"
+            class="social-proof__avatars"
+          >
+
+          <div class="social-proof__content">
+            <span class="social-proof__stars" aria-hidden="true">
+              <img src="./images/icon-star.svg" alt="">
+              <img src="./images/icon-star.svg" alt="">
+              <img src="./images/icon-star.svg" alt="">
+              <img src="./images/icon-star.svg" alt="">
+              <img src="./images/icon-star.svg" alt="">
+            </span>
+
+            <span class="social-proof__text social-proof__text--inverse">
+              200+ developers joined already
+            </span>
+          </div>
+        </aside>
+      </div>
+
+      <!-- FOOTER META -->
+      <div class="site-footer__meta">
+        <p class="site-footer__copyright">
+          © 2024 – Tech Book Club
+        </p>
+
+        <ul class="site-footer__socials" aria-label="Social links">
+          <li>
+            <a href="#" aria-label="X (Twitter)">
+              <img src="./images/logo-bluesky.svg" alt="">
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="LinkedIn">
+              <img src="./images/logo-linkedin.svg" alt="">
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </footer>
+
+</body>
+</html>
